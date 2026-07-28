@@ -1,0 +1,41 @@
+body{
+    background-color:#f0f0f0;
+    font-family:Arial, sans-serif;
+}
+
+.container{
+    width:400px;
+    margin:40px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+h1{
+    text-align:center;
+    color:blue;
+}
+
+input{
+    width:95%;
+    padding:10px;
+}
+
+button{
+    padding:10px;
+    width:100%;
+    background:blue;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkblue;
+}
+
+#quotes{
+    margin-top:20px;
+    color:green;
+}
