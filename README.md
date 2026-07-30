@@ -1,4 +1,4 @@
-# Personal Webpage
+# My Digital Portfolio
 
 This project was created using HTML, CSS and JavaScript.
 
